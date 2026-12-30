@@ -15,6 +15,8 @@
 
 </div>
 
+> **Also check out [MeshPrep Studio](https://github.com/Harshcodde/meshprep-studio)** ([Free on itch.io](https://harshcodde.itch.io/meshprep-studio)) — our free companion 3D batch optimizer & headless Blender PBR baker for Unity, Godot, Unreal & Roblox.
+
 ---
 
 ## App Preview
